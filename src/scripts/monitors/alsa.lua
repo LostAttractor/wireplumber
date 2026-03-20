@@ -84,6 +84,7 @@ function createSplitPCMLoopback(parent, id, obj_type, factory, properties)
     "node.driver",
     "node.pause-on-idle",
     "node.want-driver",
+    "node.nick",
     "port.group",
     "priority.driver",
     "resample.disable",
